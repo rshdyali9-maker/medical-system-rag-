@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-01-10T06:40:41.993844",
+  "average_scores": {
+    "semantic_similarity": 0.4011624537408352,
+    "success_rate": 1.0
+  },
+  "results": [
+    {
+      "question": "اعراض انسداد الامعاء عند حديثي الولاده",
+      "success": true,
+      "processing_time": 18.675317525863647,
+      "answer_metrics": {
+        "semantic_similarity": 0.560143232345581
+      },
+      "category": "صحة الطفل"
+    },
+    {
+      "question": "و هل حقنةالتوكسين لشلل هي بمثاية إختبار لنجاح العملية أم لا? وهل يلاحظ التحسن فور أخذها.",
+      "success": true,
+      "processing_time": 13.813958644866943,
+      "answer_metrics": {
+        "semantic_similarity": 0.4206448197364807
+      },
+      "category": "الأمراض العصبية"
+    },
+    {
+      "question": "حضرتك انا اعاني من الام اسفل البطن مع كثرة التبول والالم لايزول ولا اتحكم في التبول ف لو سمحت الافادة",
+      "success": true,
+      "processing_time": 14.62247109413147,
+      "answer_metrics": {
+        "semantic_similarity": 0.825798511505127
+      },
+      "category": "أمراض المسالك البولية والتناسلية"
+    },
+    {
+      "question": "انا اعانى من سرعة فى ضربات القلب فطلب الطبيب ايكو على القلب وعملته وطلع pat 155 فهل هذا يعنى عدد ضربات القلب عندى 155ماذا يعنى وشكرا",
+      "success": true,
+      "processing_time": 16.047694206237793,
+      "answer_metrics": {
+        "semantic_similarity": 0.1849449872970581
+      },
+      "category": "أمراض القلب و الشرايين"
+    },
+    {
+      "question": "علاج الأمراض الجهاز التناسلي بسبب الافراط في العادة السرية",
+      "success": true,
+      "processing_time": 5.831294059753418,
+      "answer_metrics": {
+        "semantic_similarity": 0.014280717819929123
+      },
+      "category": "الأمراض الجنسية"
+    }
+  ]
+}
